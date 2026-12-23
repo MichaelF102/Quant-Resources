@@ -72,7 +72,7 @@ Not sure? Start with the **QR roadmap, Phase 1**. Probability and statistics are
 
 Suggestions are welcome — but every resource must earn its place. Read [CONTRIBUTING.md](CONTRIBUTING.md) first; submissions without a verdict and difficulty level won't be merged.
 
-Found a dead link? [Open an issue](../../issues/new?template=dead-link.md). A weekly workflow also checks every link automatically.
+Found a dead link? [Open an issue](https://github.com/MichaelF102/quant-resources/issues/new?template=dead-link.md). A weekly workflow also checks every link automatically.
 
 ---
 

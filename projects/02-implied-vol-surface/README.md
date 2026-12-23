@@ -10,7 +10,7 @@ Take real NIFTY option prices, back out the volatility the market is implying fo
 
 ## Data
 
-**NSE F&O bhavcopy** (daily EOD, free) for NIFTY index options. See [data sources](../../data/data-sources.md#derivatives-india).
+**NSE F&O bhavcopy** (daily EOD, free) for NIFTY index options. See [data sources](../../data/data-sources.md#3-derivatives-india).
 
 You need for each contract: expiry, strike, option type (CE/PE), settlement or close price, open interest, volume — plus the NIFTY spot (or the near-month future) on the same day.
 

@@ -29,7 +29,7 @@ Use the spec template in [projects/README.md](projects/README.md). Starter code 
 
 ## Fixing a dead link
 
-Open a [dead-link issue](../../issues/new?template=dead-link.md) or a PR with the replacement.
+Open a [dead-link issue](https://github.com/MichaelF102/quant-resources/issues/new?template=dead-link.md) or a PR with the replacement.
 
 ## Style
 

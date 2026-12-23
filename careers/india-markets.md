@@ -82,7 +82,7 @@ See [Databases and storage](../tools-and-technologies/databases-and-storage.md) 
 | Volatility surface for NIFTY options | [Project 02](../projects/02-implied-vol-surface/) |
 | Backtest that respects circuits and settlement | [Project 03](../projects/03-honest-backtester/) |
 | Market microstructure and exchange rules | [Market microstructure](../cheatsheets/market-microstructure.md) |
-| Firms and entry routes | [Careers in India](india.md) |
+| Firms and entry routes | [Careers in India](india_opportunities.md) |
 
 ## 11. Before you rely on a rule in this file
 
